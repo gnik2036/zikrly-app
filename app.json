@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Zikrly",
+    "slug": "zikrly",
+    "version": "1.0.0",
+    "description": "Daily azkar and tasbeeh counter — stay connected with your dhikr.",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "zikrly",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D6A4F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.zikrly.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSUserNotificationUsageDescription": "Zikrly sends daily reminders to help you maintain your dhikr practice."
+      }
+    },
+    "android": {
+      "package": "com.zikrly.app",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#2D6A4F"
+      },
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#2D6A4F",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "8245654c-8f40-45bf-8180-5f140015f300"
+      }
+    },
+    "owner": "gnik2036"
+  }
+}
